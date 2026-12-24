@@ -1,0 +1,21 @@
+# Slap Battles Derlab Edition
+
+Official documentation for SBDE,
+a fanmade Roblox game developed by derlab.
+
+## Main documentation
+
+- GAME_INFO.md: General game information
+- DEVELOPMENT.md: Development status
+- CHANGELOG.md: Update history
+- FAQ.md: Frequently asked questions
+
+## Gameplay
+
+- gloves/: Glove abilities and statistics
+- badges/: Badge requirements
+
+## Important
+
+Always prioritize current mechanics over historical
+information. Do not invent undocumented mechanics.
