@@ -125,8 +125,6 @@ Badge – Wombo Combo:
     
     Notes: Exists mainly as a fun achievement and reference to the glove’s combo‑based design.
 
-All other glove descriptions following this were not made with AI btw
-
 Sky Glove
 Overview
 
